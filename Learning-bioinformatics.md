@@ -29,7 +29,8 @@ __(iii)__ The name is case sensitive.
 
 A terminal is a tool for running Linux commands, similar to the command-line tool of Windows. 
 
-![Terminal of Linux](https://github.com/liaochenlanruo/Figures/blob/master/PGCGAP/LINUX_WGS/Terminal.jpg)
+![Terminal of Linux](https://github.com/liaochenlanruo/Figures/blob/master/PGCGAP/LINUX_WGS/Terminal.png)
+[[https://github.com/liaochenlanruo/Figures/blob/master/PGCGAP/LINUX_WGS/Terminal.jpg|Terminal of Linux]]
 
 When remotely manipulating a Linux server, users can use third-party terminal tools such as [PuTTy](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) software. File transfer between the local computer and the remote server can be done via FTP software, such as [FileZilla](https://filezilla-project.org/). Enter the server's IP address, username, password, and port to sign in the server. If the server uses the FTP protocol, the port should be __21__. If the SFTP protocol is used, the port is set to __22__.
 
