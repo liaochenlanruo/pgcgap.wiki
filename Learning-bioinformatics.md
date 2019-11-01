@@ -255,7 +255,7 @@ To add other software to the environment variable, just write their path behind 
 Soft Link is similar to the shortcut of Windows system. Users can store the soft link of the executable program into the system default environment variables, such as __"/usr/bin/"__ or __"/usr/local/bin"__. Still taking the newly compiled prodigal software as an example, the formula for creating a soft link is __"sudo ln -s /home/bio/tools/Prodigal/prodigal /usr/local/bin/prodigal"__. Enter the password as prompted to complete the creation.
 
 ```
-$ln -s /home/bio/tools/Prodigal/prodigal /usr/local/bin/prodigal
+$sudo ln -s /home/bio/tools/Prodigal/prodigal /usr/local/bin/prodigal
 ```
 
 Check if the soft link is created successfully by using the "whereis" command.
