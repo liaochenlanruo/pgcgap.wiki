@@ -499,7 +499,9 @@ __Terms in Illumina sequencing:__
 ## (B) Third-generation sequencing
 Third-generation sequencing, also known as single-molecule sequencing, the sequencing process does not require PCR amplification step and can produce ultra-long reads, which can span regions with high GC content and highly repetitive regions. Currently used sequencing platforms include Pacific Biosciences (PacBio) and Oxford Nanopore.
 
-__PacBio__ uses SMRT Cell as a carrier for sequencing reactions. PacBio also uses “Sequencing by Synthesis” method, sequencing reactions are carried out in nanopores, and a DNA polymerase and a DNA template are immobilized in a nanopore. The dNTP fluorescence signal is detected during the extension reaction to determine the base sequence. The __nanopore__ sequencing technology developed by Oxford is truly real-time sequencing, which is based on electrical signals to determine the bases.
+__PacBio__ uses SMRT Cell as a carrier for sequencing reactions. PacBio also uses “Sequencing by Synthesis” method, sequencing reactions are carried out in nanopores, and a DNA polymerase and a DNA template are immobilized in a nanopore. The dNTP fluorescence signal is detected during the extension reaction to determine the base sequence.
+
+The __Nanopore__ sequencing technology developed by Oxford is truly real-time sequencing, which is based on electrical signals to determine the bases.
 
 <caption>Table 1. Characteristics, strengths and weaknesses of commonly used sequencing platforms (Besser et al. 2018)</caption>
 <table border="1">
