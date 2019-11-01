@@ -27,9 +27,20 @@ __(iii)__ The name is case sensitive.
 
 ## (C) Terminal tools
 
-A terminal is a tool for running Linux commands, similar to the command-line tool of Windows. 
+A terminal is a tool for running Linux commands, similar to the command-line tool of Windows.
 
-When remotely manipulating a Linux server, users can use third-party terminal tools such as [PuTTy](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) software. File transfer between the local computer and the remote server can be done via FTP software, such as [FileZilla](https://filezilla-project.org/). Enter the server's IP address, username, password, and port to sign in the server. If the server uses the FTP protocol, the port should be __21__. If the SFTP protocol is used, the port is set to __22__.
+![Terminal of Linux](https://liaochenlanruo.hzaubmb.org/imgs/pgcgap/Linux_WGS/Terminal.png)
+<center>Terminal of Linux</center>
+
+When remotely manipulating a Linux server, users can use third-party terminal tools such as [PuTTy](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) software.
+
+![PuTTy Configuration](https://liaochenlanruo.hzaubmb.org/imgs/pgcgap/Linux_WGS/putty.png)
+<center>PuTTy Configuration</center>
+
+ File transfer between the local computer and the remote server can be done via FTP software, such as [FileZilla](https://filezilla-project.org/). Enter the server's IP address, username, password, and port to sign in the server. If the server uses the FTP protocol, the port should be __21__. If the SFTP protocol is used, the port is set to __22__.
+
+ ![FileZilla Configuration](https://liaochenlanruo.hzaubmb.org/imgs/pgcgap/Linux_WGS/filezilla.png)
+ <center>FileZilla Configuration</center>
 
 ## (D) Commonly used commands
 
@@ -37,6 +48,9 @@ __pwd:__ Get the absolute path of the current location
 ```
 $pwd
 ```
+
+![pwd](https://liaochenlanruo.hzaubmb.org/imgs/pgcgap/Linux_WGS/pwd.png)
+<center>pwd</center>
 
 __mkdir:__ Create a directory
 ```
