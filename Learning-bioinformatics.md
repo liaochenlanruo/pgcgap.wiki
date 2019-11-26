@@ -7,9 +7,9 @@ This article introduces you to the basics of Linux, common commands usage, and s
 
 __Root directory:__ The root directory is the top-level directory of a file system, which was represented by __"/"__, and all other directories are subdirectories of the root directory.
 
-__Home directory:__ A home directory, represented by __"~/"__, is the directory that serves as the repository for a user's personal files, directories and programs. It is also the directory that a user is first in after logging into the system.
+__Home directory:__ A home directory, represented by __"~/"__, is the directory that serves as the repository for a user's personal files, directories, and programs. It is also the directory that a user is first in after logging into the system.
 
-__Absolute path:__ An absolute path, also known as full path, refers to the absolute location of a directory or file, and is the full path starting from the root directory, such as "/home/bio/". The absolute path of the current directory can be obtained by the __"pwd"__ command.
+__Absolute path:__ An absolute path, also known as the full path, refers to the absolute location of a directory or file, and is the full path starting from the root directory, such as "/home/bio/". The absolute path of the current directory can be obtained by the __"pwd"__ command.
 
 __Relative path:__ A relative path is a way to specify the location of a directory relative to another directory. The relative path does not need to start from the root directory.
 
@@ -35,7 +35,7 @@ When remotely manipulating a Linux server, users can use third-party terminal to
 
 ![PuTTy Configuration](https://liaochenlanruo.hzaubmb.org/imgs/pgcgap/Linux_WGS/putty.png)
 
- File transfer between the local computer and the remote server can be done via FTP software, such as [FileZilla](https://filezilla-project.org/). Enter the server's IP address, username, password, and port to sign in the server. If the server uses the FTP protocol, the port should be __21__. If the SFTP protocol is used, the port is set to __22__.
+ File transfer between the local computer and the remote server can be done via an FTP software, such as [FileZilla](https://filezilla-project.org/). Enter the server's IP address, username, password, and port to sign in the server. If the server uses the FTP protocol, the port should be __21__. If the SFTP protocol is used, the port is set to __22__.
 
  ![FileZilla Configuration](https://liaochenlanruo.hzaubmb.org/imgs/pgcgap/Linux_WGS/filezilla.png)
 
@@ -101,7 +101,7 @@ $vim example.txt
 ![vim example.txt](https://liaochenlanruo.hzaubmb.org/imgs/pgcgap/Linux_WGS/vimexample.png)
 ![vim example.txt](https://liaochenlanruo.hzaubmb.org/imgs/pgcgap/Linux_WGS/unwritable.png)
 
-The user is unable to enter content until the __"i"__ key was pressed to switch to input mode. When __"--INSERT --"__ appears in the lower left corner, users can enter text.
+The user is unable to enter content until the __"i"__ key was pressed to switch to input mode. When __"--INSERT --"__ appears in the lower-left corner, users can enter text.
 
 ![INSERT](https://liaochenlanruo.hzaubmb.org/imgs/pgcgap/Linux_WGS/viminsert.png)
 ![input](https://liaochenlanruo.hzaubmb.org/imgs/pgcgap/Linux_WGS/inputsth.png)
@@ -110,7 +110,7 @@ When the input is completed, users need to press the __“ESC”__ button to exi
 
 ![ESC](https://liaochenlanruo.hzaubmb.org/imgs/pgcgap/Linux_WGS/vimesc.png)
 
-Press __"shift + ;"__ to switch to the vim mode, and a __":"__ appears in the lower left corner.
+Press __"shift + ;"__ to switch to the vim mode, and a __":"__ appears in the lower-left corner.
 
 ![shift + ;](https://liaochenlanruo.hzaubmb.org/imgs/pgcgap/Linux_WGS/vimshift.png)
 
@@ -223,7 +223,7 @@ $htop
 
 ## (E) Environment Variables
 
-It is often necessary to set environment variables when installing software. The so-called environment variable is to tell the computer where the software was installed. The file that stores the environment variable is hidden in the user's home directory and can be viewed with the __"ls -a"__ command.
+It is often necessary to set environment variables when installing the software. The so-called environment variable is to tell the computer where the software was installed. The file that stores the environment variable is hidden in the user's home directory and can be viewed with the __"ls -a"__ command.
 
 ```
 $ls -a ~/
@@ -231,13 +231,13 @@ $ls -a ~/
 
 ![ls -a ~/](https://liaochenlanruo.hzaubmb.org/imgs/pgcgap/Linux_WGS/lsahome.png)
 
-__".bashrc"__ and __".profile"__ are both environment variable configuration files, usually we only need to edit ".bashrc".
+__".bashrc"__ and __".profile"__ are both environment variable configuration files, usually, we only need to edit ".bashrc".
 
 ## (F) Software Installation on Linux
 
 ### (i) Source code compilation and installation
 
-The source code installation is suitable for all Linux distributions and macOS. Take the "AbySS" genome assembly software as an example to demonstrate the source code compilation and installation, a total of three steps are required: configuration (./configure), compilation (make) and installation (sudo make install). First enter the "AbySS" software directory, and view the files in the directory, find the configuration file "configure", and configure the software according to the instructions in "README.md".
+The source code installation is suitable for all Linux distributions and macOS. Take the "AbySS" genome assembly software as an example to demonstrate the source code compilation and installation, a total of three steps are required: configuration (./configure), compilation (make) and installation (sudo make install). First, enter the "AbySS" software directory, and view the files in the directory, find the configuration file "configure", and configure the software according to the instructions in "README.md".
 
 ```
 $cd abyss-2.1.5/
@@ -276,13 +276,13 @@ $sudo apt-get install abyss
 ![sudo apt-get install abyss](https://liaochenlanruo.hzaubmb.org/imgs/pgcgap/Linux_WGS/aptabyss1.png)
 ![sudo apt-get install abyss](https://liaochenlanruo.hzaubmb.org/imgs/pgcgap/Linux_WGS/aptabyss2.png)
 
-### (iii) Install software by editing environment variables
+### (iii) Install the software by editing environment variables
 
-The prokaryotic gene prediction software "Prodigal" was used as an example. First find the prodigal source codes on Github, click on "Clone or download" and copy the git address.
+The prokaryotic gene prediction software "Prodigal" was used as an example. First, find the prodigal source codes on Github, click on "Clone or download" and copy the git address.
 
 ![git](https://liaochenlanruo.hzaubmb.org/imgs/pgcgap/Linux_WGS/githubprodigal.png)
 
-Enter the tools directory in the terminal and enter the clone command to clone the project to local computer. The command formula is __"git clone link"__.
+Enter the tools directory in the terminal and enter the clone command to clone the project to the local computer. The command formula is __"git clone link"__.
 
 ```
 $git clone https://github.com/hyattpd/Prodigal.git
@@ -332,7 +332,7 @@ Add the configuration statement __"export PATH=$PATH:$HOME/tools/Prodigal"__ at 
 
 ![environment variable](https://liaochenlanruo.hzaubmb.org/imgs/pgcgap/Linux_WGS/prodigalpath.png)
 
-Save and exit after editing is complete. Then execute the __"source ~/.bashrc"__ command to notice the system that the ".bashrc" document has been changed.
+Save and exit after editing is complete. Then execute the __"source ~/.bashrc"__ command to notify the system that the ".bashrc" document has been changed.
 
 ```
 $source ~/.bashrc
@@ -366,7 +366,7 @@ $whereis prodigal
 
 ![whereis prodigal](https://liaochenlanruo.hzaubmb.org/imgs/pgcgap/Linux_WGS/whereisprodigal.png)
 
-__Notice:__ Users must enter the absolute path when creating a soft link, otherwise you will get error message "Too many levels of symbolic links".
+__Notice:__ Users must enter the absolute path when creating a soft link, otherwise you will get the error message "Too many levels of symbolic links".
 
 ### (v) Install the software via Anaconda Package Manager
 
@@ -389,7 +389,7 @@ __start installation__
 $bash Miniconda3-latest-Linux-x86_64.sh
 ```
 
-Press Enter when prompted to view the license, enter "yes" and press "Enter" to continue. Press "Enter" to confirm the installation location. Miniconda is installed in the miniconda3 directory under the home directory. Type "yes" and press "Enter" to initialize. Finally run the "source ~/.bashrc" command.
+Press Enter when prompted to view the license, enter "yes" and press "Enter" to continue. Press "Enter" to confirm the installation location. Miniconda is installed in the miniconda3 directory under the home directory. Type "yes" and press "Enter" to initialize. Finally, run the "source ~/.bashrc" command.
 
 ![install miniconda3](https://liaochenlanruo.hzaubmb.org/imgs/pgcgap/Linux_WGS/initialMiniconda.png)
 
@@ -416,13 +416,13 @@ Enter __"y"__ as prompted to complete the installation.
 
 ### (i) Source code compilation and installation
 
-The source code installation method of macOS is same as the Linux installation method.
+The source code installation method of macOS is the same as the Linux installation method.
 
 ### (ii) Create a soft link
 
 The configuration method is the same as Linux.
 
-### (iii) Install software by adding environment variables
+### (iii) Install the software by adding environment variables
 
 The macOS environment variable configuration method is the same as that of the Linux, but the configuration file is ".bash_profile" in the home directory. Run the following command to edit it.
 
@@ -474,7 +474,7 @@ $conda install bwa
 
 ## (A) "Next-generation" sequencing
 
-The core idea of the next-generation sequencing technology (NGS) is “Sequencing by Synthesis”, which determines the sequence of DNA by capturing the newly added dNTP. The most widely used platform is mainly Illumina's products. The advantages of NGS includes high throughput, scalability, low error rate, low cost, and speed.
+The core idea of the next-generation sequencing technology (NGS) is “Sequencing by Synthesis”, which determines the sequence of DNA by capturing the newly added dNTP. The most widely used platform is mainly Illumina's products. The advantages of NGS include high throughput, scalability, low error rate, low cost, and speed.
 
 __Terms in Illumina sequencing:__
 
@@ -488,7 +488,7 @@ __Terms in Illumina sequencing:__
 
 - __Lane:__ There are eight lanes on each flowcell, samples can be loaded on the lane for simultaneous analysis on the Illumina sequencing system.
 
-- __Raw data:__ Reads with adapters, linker, low quality sequences and short sequences.
+- __Raw data:__ Reads with adapters, linkers, low-quality sequences, and short sequences.
 
 - __Clean data:__ The adapters, linker, low-quality reads, shorter reads and reads produced by ribosomal RNA and ncRNA were removed from Raw data.
 
@@ -499,7 +499,7 @@ __Terms in Illumina sequencing:__
 ## (B) Third-generation sequencing
 Third-generation sequencing, also known as single-molecule sequencing, the sequencing process does not require PCR amplification step and can produce ultra-long reads, which can span regions with high GC content and highly repetitive regions. Currently used sequencing platforms include Pacific Biosciences (PacBio) and Oxford Nanopore.
 
-__PacBio__ uses SMRT Cell as a carrier for sequencing reactions. PacBio also uses “Sequencing by Synthesis” method, sequencing reactions are carried out in nanopores, and a DNA polymerase and a DNA template are immobilized in a nanopore. The dNTP fluorescence signal is detected during the extension reaction to determine the base sequence.
+__PacBio__ uses SMRT Cell as a carrier for sequencing reactions. PacBio also uses the “Sequencing by Synthesis” method, sequencing reactions are carried out in nanopores, and a DNA polymerase and a DNA template are immobilized in a nanopore. The dNTP fluorescence signal is detected during the extension reaction to determine the base sequence.
 
 The __Nanopore__ sequencing technology developed by Oxford is truly real-time sequencing, which is based on electrical signals to determine the bases.
 
@@ -697,11 +697,11 @@ __Sequencing depth:__ Sequencing depth refers to the ratio of the total number o
 
 __Coverage:__ Coverage refers to the proportion of sequences obtained by sequencing to the whole genome. Due to the presence of complex regions such as high GC and repetitive sequences in the genome, sequences obtained by sequencing often fail to cover all regions of the genome. For example, the coverage is 96%, indicating that 4% of the genome regions were not sequenced.
 
-__Read, Contig and Scaffold:__
+__Read, Contig, and Scaffold:__
 The sequences obtained by sequencing were called __reads__. the sequence assembled from reads according to their overlap is known as __contig__. The contigs are arranged in order according to the pair ends information to obtain a __scaffold__.
 
 __N50:__ [N50](http://www.metagenomics.wiki/pdf/definition/assembly/n50) is a measure to describe the quality of assembled genomes that are fragmented in contigs of different length. The N50 is defined as the minimum contig length needed to cover 50% of the genome.
 
-# Referances
+# References
 
 Besser J, Carleton HA, Gerner-Smidt P, Lindsey RL, Trees E. Next-generation sequencing technologies and their application to the study and control of bacterial infections. *Clinical Microbiology and Infection*, 2018, 24: 335-341
