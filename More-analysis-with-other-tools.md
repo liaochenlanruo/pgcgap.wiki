@@ -50,3 +50,18 @@
 
 - Identification and annotation of prophage sequences within bacterial genomes and plasmids with [PHASTER](http://phaster.ca/)
 
+# Average Nucleotide Identity (ANI) calculation
+
+- [Kostas lab](http://enve-omics.ce.gatech.edu/ani/index)
+
+- [ChunLab's online Average Nucleotide Identity (ANI) calculator](https://www.ezbiocloud.net/tools/ani)
+
+# Protein sequence vs profile-HMM database
+
+- Fast and sensitive homology searches with [The HMMER web server](https://www.ebi.ac.uk/Tools/hmmer/search/hmmscan)
+
+# Multi-Locus Sequence Typing (MLST)
+
+- With a [webserver](https://cge.cbs.dtu.dk//services/MLST/)
+
+- With a [local tool](https://github.com/liaochenlanruo/MLST)
