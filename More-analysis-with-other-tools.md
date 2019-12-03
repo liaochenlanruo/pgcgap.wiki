@@ -38,7 +38,7 @@
 
 # CRISPR prediction
 
-- Annotation of CRISPR¡ªCas systems with [CRISPRone](https://omics.informatics.indiana.edu/CRISPRone/index.php)
+- Annotation of CRISPR-Cas systems with [CRISPRone](https://omics.informatics.indiana.edu/CRISPRone/index.php)
 
 - [CRISPRs web server](https://crispr.i2bc.paris-saclay.fr/)
 
