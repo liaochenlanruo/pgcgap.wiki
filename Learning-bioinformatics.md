@@ -591,7 +591,7 @@ The __Nanopore__ sequencing technology developed by Oxford is truly real-time se
 <td>PacBio RSII</td>
 <td>0.5–1</td>
 <td>Up to 60 kb</td>
-<td>ead length, speed (Average 10 kb, N50 20 kb)</td>
+<td>Read length, speed (Average 10 kb, N50 20 kb)</td>
 <td>High error rate and initial</td>
 </tr>
 <tr>
